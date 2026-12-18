@@ -1,0 +1,9 @@
+{
+  "sites": {
+    "my-hlx-site": {
+      "previewOrg": "bosschaert",
+      "previewSite": "my-hlx-site",
+      "contentHostUrl": "https://api.aem.live/bosschaert/sites/my-hlx-site/source/"
+    }
+  }
+}
